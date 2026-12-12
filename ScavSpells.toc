@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: ScavSpells
+## Notes: Mage utility bar for WoW Forever
+## Version: 1.0.0
+## SavedVariablesPerCharacter: ScavSpellsDB
+Core.lua
+Alerts.lua

@@ -1,0 +1,15 @@
+# Changelog
+- 1.0.0: release documentation, remove unused locals and overwritten drag handlers, preserve pending numeric appearance edits when changing sound or layout. No saved-variable schema or secure macro changes.
+- 0.5.8: dynamic gem textures, outlined larger counters and alert timers/stacks.
+- 0.5.7: four Forever gems only, centered count, legacy macro migration.
+- 0.5.6: gem consumption button (superseded before acceptance).
+- 0.5.5: three settings tabs, per-alert sound choices and previews.
+- 0.5.4: native proc sound registration.
+- 0.5.3: group portal announcements.
+- 0.5.2: utility title and red preparation button, hidden when stocked.
+- 0.5.1: Fingers of Frost outside combat, movable settings, independent movement timers.
+- 0.5.0: alert customization and settings.
+- 0.4.0: armor and intellect maintenance reminders.
+- 0.3.3: hybrid proc tracking, missing-only Ice Barrier, remove Winter's Chill.
+- 0.2.0: smart replenishment.
+- 0.1.1: validated utility bar.
