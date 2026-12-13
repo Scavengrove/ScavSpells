@@ -212,7 +212,7 @@ for _,v in ipairs({'PLAYER_LOGIN','PLAYER_REGEN_DISABLED','PLAYER_REGEN_ENABLED'
 e:SetScript('OnEvent',function(_,event,unit,castGUID,spellID)
  if event=='PLAYER_LOGIN' then
   if select(2,UnitClass('player'))~='MAGE' then return end
-  ScavSpellsDB=ScavSpellsDB or {}; ScavSpellsDB.alerts=ScavSpellsDB.alerts or {}; db=ScavSpellsDB.alerts; db.mode=nil; db.enabled=db.enabled or {}; db.sounds=db.sounds or {}; db.soundChoices=db.soundChoices or {}; db.size=db.size or 48; db.spacing=db.spacing or 4; db.layout=db.layout or "horizontal"
+  ScavSpellsDB=ScavSpellsDB or {}; ScavSpellsDB.alerts=ScavSpellsDB.alerts or {}; db=ScavSpellsDB.alerts; db.mode=nil; if not db.persistentProcsMigrated then db.outside=true; db.persistentProcsMigrated=true end; if db.outside==nil then db.outside=true end; db.enabled=db.enabled or {}; db.sounds=db.sounds or {}; db.soundChoices=db.soundChoices or {}; db.size=db.size or 48; db.spacing=db.spacing or 4; db.layout=db.layout or "horizontal"
   frame=CreateFrame('Frame',nil,UIParent); frame:SetSize(412,48); frame:SetPoint(db.point or 'CENTER',UIParent,db.relative or 'CENTER',db.x or 0,db.y or 100); frame:SetMovable(true); frame:SetClampedToScreen(true)
   frame.handle=CreateFrame('Button',nil,frame,'UIPanelButtonTemplate'); frame.handle:SetSize(180,24); frame.handle:SetPoint('BOTTOM',frame,'TOP',0,5); frame.handle:SetText('Drag ScavSpells alerts'); frame.handle:RegisterForDrag('LeftButton'); frame.handle:SetScript('OnDragStart',function() if preview and not locked() then frame:StartMoving() end end); frame.handle:SetScript('OnDragStop',savePosition)
   if C_AddOns and C_AddOns.LoadAddOn then pcall(C_AddOns.LoadAddOn,'Blizzard_AuraContainer') end

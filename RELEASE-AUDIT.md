@@ -8,3 +8,6 @@ Combat review: secure assignments and layout guarded by combat checks; preparati
 Performance: inventory scans repeat per tracked item on bag events; maintenance scans spellbook and auras outside combat on registered events; alert rendering runs at 0.2-second intervals. No profiling available; retain tested behavior rather than introduce unmeasured optimization. Existing limitations: Ice Barrier timer cannot detect early break, experimental Arcane Blast, English name matching, fixed secure item fallback, native labels preview-only, native sounds may play outside combat. Seven waived earlier checks cover Ice Barrier recast, Heating Up and stacks, native durations, Arcane Blast and stacks/expiry; later native timer readability was tested but not all waived scenarios independently confirmed.
 
 No new overall project license selected; owner approval required before public distribution. Lua 5.4 syntax check and archive integrity check are static only; no Forever client available.
+
+## 1.0.1 follow-up
+Outside-combat proc visibility uses the existing db.outside path. A one-time per-character migration enables it; Restore Defaults now enables it. No aura lookup, secure action, or sound registration changes. Runtime verification pending.

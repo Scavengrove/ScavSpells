@@ -1,4 +1,4 @@
-# ScavSpells 1.0.0
+# ScavSpells 1.0.1
 Mage utility and proc alerts for WoW Forever 1.60.1 (build 71346, interface 16001). English spell names and Horde city destinations are used. Other clients and locales are not certified.
 
 ## Install / upgrade
@@ -14,7 +14,7 @@ The red preparation button prioritizes missing known gems, then highest-rank wat
 ## Settings and alerts
 /ss opens Preparation, Alerts and Appearance tabs. Apply saves numeric thresholds, icon size (24–80) and spacing (0–20); alert toggles, sound choices and layout apply immediately. Sound choices: Default, Chime, Bell, Ping, Double tone. Selecting previews the sound. Sounds default off. Native gain sounds use Master and a 1.5-second throttle; they may play outside combat even when the visual is hidden. Default uses the original chime for native alerts and game sound 8959 for other alerts.
 
-Alerts: Fingers of Frost, Clearcasting, Missile Barrage, missing Ice Barrier, Heating Up, Arcane Blast, missing armor and missing intellect. Fingers of Frost persists outside combat. Armor and intellect reminders are outside combat only. Ice Barrier is missing-only in combat, estimated from a cached aura and 60-second cast timer; early shield break cannot reliably be detected. Arcane Blast is experimental. Native card labels appear in preview only. Native sounds require client aura sound APIs. Native proc visibility and secret aura values are not read directly by the addon.
+Alerts: Fingers of Frost, Clearcasting, Missile Barrage, missing Ice Barrier, Heating Up, Arcane Blast, missing armor and missing intellect. All proc alerts remain eligible outside combat by default, while their underlying auras are active and readable by the existing backend. Fingers of Frost always remains eligible. Existing characters are migrated once to enable outside-combat proc visuals; /ssalerts outside can still toggle other proc visuals, and Restore Defaults enables them again. Armor and intellect reminders are outside combat only. Ice Barrier is missing-only in combat, estimated from a cached aura and 60-second cast timer; early shield break cannot reliably be detected. Arcane Blast is experimental. Native card labels appear in preview only. Native sounds require client aura sound APIs. Native proc visibility and secret aura values are not read directly by the addon.
 
 Move either bar independently via Appearance; movement expires after 30 seconds (utility relock may be deferred in combat). Restore defaults resets preferences, not positions. Settings changes are restricted during combat.
 

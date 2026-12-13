@@ -1,4 +1,5 @@
 # Changelog
+- 1.0.1: enable outside-combat proc visuals by default, migrate existing characters once, and update Restore Defaults. Maintenance and Ice Barrier rules unchanged.
 - 1.0.0: release documentation, remove unused locals and overwritten drag handlers, preserve pending numeric appearance edits when changing sound or layout. No saved-variable schema or secure macro changes.
 - 0.5.8: dynamic gem textures, outlined larger counters and alert timers/stacks.
 - 0.5.7: four Forever gems only, centered count, legacy macro migration.
